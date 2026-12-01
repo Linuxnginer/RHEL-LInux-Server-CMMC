@@ -1,4 +1,4 @@
-# CMMC Linux Baseline
+# RHEL Linux CMMC Baseline
 
 Security baseline and hardening framework for Rocky Linux / RHEL-based systems aligned to technical requirements found in **CMMC Level 2 / NIST SP 800-171**.
 
