@@ -1,8 +1,8 @@
 # RHEL Linux CMMC Baseline
 
-This project provides a practical security baseline for **RHEL Linux systems operating in Defense Industrial Base (DIB) and CMMC Level 2 environments**.
+This project provides practical Bash scripts for **RHEL Linux systems operating in Defense Industrial Base (DIB), DISA STIG, or CMMC Level 2 environments**.
 
-A standard RHEL installation requires additional hardening for security controls such as authentication, access control, auditing, logging, and system configuration. This project uses **Bash scripts based on DISA STIG requirements** to help identify and implement these security controls without requiring Ansible, Puppet, or other configuration-management platforms.
+A standard RHEL installation requires additional hardening for security controls such as authentication, access control, auditing, logging, and system configuration. This project uses **Bash scripts to implement DISA STIG requirements**without requiring Ansible, Puppet, or other configuration-management platforms.
 
 The `**Compliance/**` folder maps each Bash script to the applicable **DISA STIG requirements and CMMC Level 2 controls**, showing how the technical configurations support the required security controls and can be used to **collect and document compliance evidence**.
 
