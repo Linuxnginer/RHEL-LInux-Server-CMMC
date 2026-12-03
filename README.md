@@ -4,7 +4,7 @@ Deploying Linux compute nodes in Defense Industrial Base (DIB) environments or f
 
 A standard RHEL installation does not provide all of the cryptographic controls, auditing, access controls, logging, and system hardening required for security-sensitive workloads. In constrained, air-gapped, or tactical environments, however, deploying heavy configuration-management platforms such as Ansible or Puppet may not always be practical.
 
-This repository addresses that gap by providing **modular Bash scripts based on DISA Security Technical Implementation Guide (STIG) security requirements** that can be used to audit and harden RHEL Linux systems.
+This repository addresses the **CMMC Level 2** gap by providing **Bash scripts based on DISA Security Technical Implementation Guide (STIG) security requirements** that can be used to harden RHEL Linux systems.
 
 The goal is to provide a practical starting point for Linux security hardening without requiring a full configuration-management platform.
 
