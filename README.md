@@ -6,6 +6,8 @@ A standard RHEL installation does not provide all of the cryptographic controls,
 
 This repository addresses the **CMMC Level 2** gap by providing **Bash scripts based on DISA Security Technical Implementation Guide (STIG) security requirements** that can be used to harden RHEL Linux systems.
 
+See the `**Compliance/**` folder for the mapping between the Bash scripts, applicable **DISA STIG requirements**, and **CMMC Level 2 controls**. This provides a clear relationship between the technical hardening implemented by the scripts and the security requirements they support.
+
 The goal is to provide a practical starting point for Linux security hardening without requiring a full configuration-management platform.
 
 > **Important:** Do not apply every hardening configuration blindly. Linux servers may have different roles, applications, network requirements, and production dependencies. Always review the audit results and determine which controls are appropriate for your specific CUI or IT environment before making changes.
