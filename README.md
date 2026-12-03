@@ -1,16 +1,14 @@
 # RHEL Linux CMMC Baseline
 
-Deploying Linux compute nodes in Defense Industrial Base (DIB) environments or forward tactical edge networks requires bridging the gap between a default operating system installation and federal security requirements.
+This project provides a practical security baseline for **RHEL Linux systems operating in Defense Industrial Base (DIB) and CMMC Level 2 environments**.
 
-A standard RHEL installation does not provide all of the cryptographic controls, auditing, access controls, logging, and system hardening required for security-sensitive workloads. In constrained, air-gapped, or tactical environments, however, deploying heavy configuration-management platforms such as Ansible or Puppet may not always be practical.
+A standard RHEL installation requires additional hardening for security controls such as authentication, access control, auditing, logging, and system configuration. This project uses **Bash scripts based on DISA STIG requirements** to help identify and implement these security controls without requiring Ansible, Puppet, or other configuration-management platforms.
 
-This repository addresses the **CMMC Level 2** gap by providing **Bash scripts based on DISA Security Technical Implementation Guide (STIG) security requirements** that can be used to harden RHEL Linux systems.
+The `**Compliance/**` folder maps each Bash script to the applicable **DISA STIG requirements and CMMC Level 2 controls**, showing how the technical configuration supports the required security controls.
 
-See the `**Compliance/**` folder for the mapping between the Bash scripts, applicable **DISA STIG requirements**, and **CMMC Level 2 controls**. This provides a clear relationship between the technical hardening implemented by the scripts and the security requirements they support.
+The goal is to provide a **simple, auditable, and customizable Linux hardening baseline** that can be adapted to different server roles and operational environments.
 
-The goal is to provide a practical starting point for Linux security hardening without requiring a full configuration-management platform.
-
-> **Important:** Do not apply every hardening configuration blindly. Linux servers may have different roles, applications, network requirements, and production dependencies. Always review the audit results and determine which controls are appropriate for your specific CUI or IT environment before making changes.
+> **Important:** Review audit results and test all hardening changes before applying them to production systems. Different Linux servers may require different configurations based on their role, applications, and network requirements.
 
 ---
 
