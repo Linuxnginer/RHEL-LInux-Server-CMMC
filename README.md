@@ -4,9 +4,7 @@ This project provides a practical security baseline for **RHEL Linux systems op
 
 A standard RHEL installation requires additional hardening for security controls such as authentication, access control, auditing, logging, and system configuration. This project uses **Bash scripts based on DISA STIG requirements** to help identify and implement these security controls without requiring Ansible, Puppet, or other configuration-management platforms.
 
-The `**Compliance/**` folder maps each Bash script to the applicable **DISA STIG requirements and CMMC Level 2 controls**, showing how the technical configuration supports the required security controls.
-
-The goal is to provide a **simple, auditable, and customizable Linux hardening baseline** that can be adapted to different server roles and operational environments.
+The `**Compliance/**` folder maps each Bash script to the applicable **DISA STIG requirements and CMMC Level 2 controls**, showing how the technical configurations support the required security controls and can be used to **collect and document compliance evidence**.
 
 > **Important:** Review audit results and test all hardening changes before applying them to production systems. Different Linux servers may require different configurations based on their role, applications, and network requirements.
 
