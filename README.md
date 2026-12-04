@@ -164,7 +164,7 @@ If the script has already been copied to `/root`, run:
 
 ```bash
 chmod 750 /root/Auditscript.sh
-sudo /root/Auditscript.sh
+sudo ./Auditscript.sh
 ls -lt /root/*-security-audit-*.txt
 ```
 
