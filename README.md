@@ -170,33 +170,6 @@ ls -lt /root/*-security-audit-*.txt
 
 ---
 
-## Recommended Workflow
-
-```text
-Deploy RHEL Server
-        │
-        ▼
-Run Auditscript.sh
-        │
-        ▼
-Review Security Audit
-        │
-        ▼
-Identify Required Controls
-        │
-        ▼
-Implement / Adjust Hardening
-        │
-        ▼
-Run Audit Again
-        │
-        ▼
-Verify Configuration
-        │
-        ▼
-Document Results
-```
-
 ## Scope and Disclaimer
 
 This project is intended to provide a **security auditing and hardening baseline** for RHEL Linux systems operating in security-sensitive environments.
